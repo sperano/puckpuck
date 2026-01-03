@@ -1,0 +1,15 @@
+{
+  "originHash" : "d4259384d0d5ff3edb2489ee5e2ad7ab7288f013cb1a1b7dde9aaecabc4dd240",
+  "pins" : [
+    {
+      "identity" : "nhl-api-swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/sperano/nhl-api-swift",
+      "state" : {
+        "revision" : "4edc1786f8c0baca500e07a758ce7b17a6380c37",
+        "version" : "0.9.0"
+      }
+    }
+  ],
+  "version" : 3
+}
